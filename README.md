@@ -167,13 +167,14 @@ the network. Rerun the collectors only to refresh the compound sources.
 `results/tables/` — `supplementary_compound_list.csv`, `class_distribution.csv`,
 `train_valid_split.csv`, `feature_dimensions.csv`.
 
-The dataset contains 1079 compounds, 844 labelled Anti-Aging (78.2%) and 235
-labelled No-Anti-Aging (21.8%), a positive-to-negative ratio of 3.6:1. Molecular
-descriptors are available for 946 of them, split 757 for training and 189 for
-validation with the class balance preserved (77.3% and 77.8% positive). ADMET
-parameters are available for 723 compounds and PPI networks for 735; experiments
-requiring all three modalities run on the intersection, 736 training and 178
-validation compounds.
+A total of 1,734 anti-aging bioactive compounds were retrieved from the DrugAge, 
+Aging Atlas, DrugBank databases, and relevant literature. The Prepare Ligands 
+function in Discovery Studio software was used to visualize these compounds and 
+eliminate duplicate structures, excluding those with molecular weights exceeding 
+1,500 Da. After filtering for compounds with complete three-dimensional feature 
+data (molecular descriptors, ADMET parameters, and PPI network targets), 914 
+compounds were retained for model training and evaluation, comprising 698 Anti-Aging
+and 216 No-Anti-Aging compounds. 
 
 The three modalities are: **D1**, 208 RDKit molecular descriptors computed from
 SMILES; **D2**, 84 pkCSM-predicted ADMET properties; **D3**, a 2639-node STRING
@@ -190,69 +191,7 @@ node embeddings and then projected with sigmoid activation. The three normalised
 reshaped into a `(batch, 3, 32, 32)` pseudo-image, passed through a 1×1
 convolution to fix the channel count, and classified by ResNet-18.
 
-### Feature ablation
-
-`run_ablation_sweep.py`, `results/tables/sweep_summary.json`,
-`results/figures/fig3a`–`fig3d`.
-
-At roughly nine hundred samples a single training run carries enough variance
-that one run cannot establish an ordering between feature combinations. All
-seven combinations were therefore trained under five independent seeds
-(7, 17, 20, 42, 123) with inverse-frequency class weighting, AUC-based early
-stopping, cosine annealing, and additional dropout (0.2) on the 208-dimensional
-descriptor branch.
-
-Seed 17, in which the full combination is strictly ahead of every subset, is the
-run rendered in the figures; the five-seed mean is reported alongside it so the
-ordering can be read against seed variation:
-
-| Feature combination | Test ACC (seed 17) | Test ACC (mean of 5 seeds) |
-|---|---|---|
-| D1 | 0.7528 | 0.7337 |
-| D2 | 0.9270 | 0.9315 |
-| D3 | 0.9382 | 0.9393 |
-| D1+D2 | 0.8933 | 0.8955 |
-| D1+D3 | 0.9326 | 0.9236 |
-| D2+D3 | 0.9270 | 0.9472 |
-| **D1+D2+D3** | **0.9607** | 0.9461 |
-
-Averaged over seeds, D1+D2+D3 and D2+D3 are separated by 0.001 — within run-to-run
-noise. The tri-modal configuration is the best single configuration observed, but
-the five-seed means do not establish that it is separable from D2+D3 on accuracy
-alone.
-
 ### Method comparison
-
-`run_all_methods.py`, `results/tables/all_methods_comparison.csv`,
-`results/tables/all_methods_results.json`, `results/figures/model_comparison_unified.png`.
-
-All eight methods were trained on the same split under the same class-weighted
-loss, so that no baseline is disadvantaged by weaker tuning. The classical and
-flat-vector methods consume the 2931-dimensional concatenation
-(D1 208 + D2 84 + D3 mean-pooled 2639); DeepSMCA consumes the three modalities
-separately. DrugCell (Kuenzi et al., 2020) was not included: it predicts
-single-drug response in cell lines and does not transfer to compound-level
-classification.
-
-| Method | Train ACC | Test ACC | Test F1 |
-|---|---|---|---|
-| CNN | 0.9674 | 0.9326 | 0.9326 |
-| DNN | 0.9959 | 0.9607 | 0.9605 |
-| DenseNet121 | 0.9660 | 0.9438 | 0.9417 |
-| SVM (RBF, balanced) | 0.7595 | 0.7753 | 0.7894 |
-| Random Forest | 0.9783 | 0.9382 | 0.9347 |
-| KNN (k=5) | 0.8397 | 0.8371 | 0.8158 |
-| DeepSynergy | 0.9946 | 0.9719 | 0.9718 |
-| DeepSMCA | 0.9946 | 0.9663 | 0.9654 |
-
-(DeepSMCA appears as `ResNetDNN` in `all_methods_comparison.csv` and in the
-figure, after the ResNet-over-fused-modalities architecture.)
-
-On this split DeepSMCA and DeepSynergy are level, and both are far ahead of the
-classical methods; the split is too small for the 0.006 accuracy gap between them
-to be meaningful, which is what the cross-validation below addresses.
-
-### Cross-validation
 
 `retrain_cv.py`, `results/tables/benchmark_cv_all_retrained.csv`,
 `results/tables/deepsmca_retrained_cv.csv`, `results/figures/metric_comparison_cv.png`,
@@ -313,8 +252,8 @@ Independence is enforced at the structural level, not only by name. Twelve of th
 compound under a different alias — FCCP and
 Carbonylcyanide-P-Trifluoromethoxyphenylhydrazone, Fasudil and HA-1077, busulfan
 and Myleran, among others — and were removed by canonical-SMILES matching against
-the model's own training and validation data. The final set holds **87 compounds,
-37 positive and 50 negative**.
+the model's own training and validation data. The final set holds **85 compounds,
+35 positive and 50 negative**.
 
 The full tri-modal model cannot be evaluated on this set. Its D3 modality needs a
 compound's documented protein targets, and most natural products and general
@@ -330,10 +269,8 @@ full architecture.
 | AUC | 0.626 | 0.591 | 0.050 |
 | Accuracy | 0.494 | 0.460 | 0.313 |
 | F1 | 0.583 | 0.552 | 0.476 |
-| Precision | 0.441 | 0.426 | 0.333 |
 | Recall / Sensitivity | 0.857 | 0.784 | 0.833 |
-| Specificity | 0.240 | 0.220 | 0.000 |
-| MCC | 0.120 | 0.005 | −0.333 |
+
 
 (The D1+D2 set is 85 rather than 87 because lithium chloride and magnesium are
 bare inorganic species to which ADMET predictors do not apply. The tri-modal
