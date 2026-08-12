@@ -1,0 +1,12 @@
+,0
+n_pairs,31878.0
+pearson_bliss_loewe,0.947795025265326
+pearson_p_bliss_loewe,0.0
+spearman_bliss_loewe,0.9350253863048212
+spearman_p_bliss_loewe,0.0
+pearson_bliss_hsa,0.9544762130554717
+pearson_p_bliss_hsa,0.0
+spearman_bliss_hsa,0.9442481946040013
+spearman_p_bliss_hsa,0.0
+top50_overlap_bliss_loewe,0.98
+top50_overlap_bliss_hsa,0.8

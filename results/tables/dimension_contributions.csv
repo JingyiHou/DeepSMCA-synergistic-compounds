@@ -1,0 +1,4 @@
+Dimension,Contribution (%),Sum |SHAP|
+D1 (Molecular Descriptors),23.4,3.3462
+D2 (ADMET Parameters),17.1,2.4447
+D3 (PPI Network),59.5,8.4954

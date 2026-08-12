@@ -1,0 +1,12 @@
+metric,value
+AUC,0.05
+ACC,0.3125
+F1,0.47619047619047616
+Precision,0.3333333333333333
+Recall,0.8333333333333334
+Specificity,0.0
+MCC,-0.3333333333333333
+n_samples,16
+n_positive,6
+n_negative,10
+n_skipped,69

@@ -1,0 +1,4 @@
+Split,Total,Anti-Aging (Positive),No-Anti-Aging (Negative),Positive Ratio (%)
+Training,757,585,172,77.3
+Validation,189,147,42,77.8
+Overall,946,732,214,77.4

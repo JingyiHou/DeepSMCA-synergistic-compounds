@@ -1,0 +1,4 @@
+Dimension,Features,Source,Samples with Data
+D1: Molecular Descriptors,208,RDKit (208 molecular descriptors from SMILES),946
+D2: ADMET Parameters,84,pkCSM predicted ADMET properties,723
+D3: PPI Network,2639 nodes x 32 (VGAE embedding),STRING database protein-protein interactions,735

@@ -1,0 +1,676 @@
+[
+  {
+    "gp_id": "GP00002",
+    "cas": "14937-32-7",
+    "n_experiments": 1,
+    "ls_values": [
+      15.7
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "1,2,3,4,6-Penta-O-Galloyl-B-D-Glucose",
+    "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC(=O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O)OC(=O)C5=CC(=C(C(=C5)O)O)O)OC(=O)C6=CC(=C(C(=C6)O)O)O",
+    "smiles_source": "cas:14937-32-7"
+  },
+  {
+    "gp_id": "GP00003",
+    "cas": "274-85-1",
+    "n_experiments": 1,
+    "ls_values": [
+      19.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "7-Amino-1,2,4-Triazolo- [1,5-A]Pyridine-6,8-Dicarbonitriles",
+    "smiles": "C1=CC2=NC=NN2C=C1",
+    "smiles_source": "cas:274-85-1"
+  },
+  {
+    "gp_id": "GP00005",
+    "cas": "214358-33-5",
+    "n_experiments": 2,
+    "ls_values": [
+      13.0,
+      7.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "1400W",
+    "smiles": "CC(=NCC1=CC=CC(=C1)CN)N.Cl.Cl",
+    "smiles_source": "cas:214358-33-5"
+  },
+  {
+    "gp_id": "GP00006",
+    "cas": "57-91-0",
+    "n_experiments": 1,
+    "ls_values": [
+      12.0,
+      0.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "17-A-Estradiol",
+    "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@H]2O)CCC4=C3C=CC(=C4)O",
+    "smiles_source": "cas:57-91-0"
+  },
+  {
+    "gp_id": "GP00007",
+    "cas": "5805-39-0",
+    "n_experiments": 1,
+    "ls_values": [
+      35.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "2-(2-Aminophenyl)-1H-Benzimidazole",
+    "smiles": "C1=CC=C(C(=C1)C2=NC3=CC=CC=C3N2)N",
+    "smiles_source": "cas:5805-39-0"
+  },
+  {
+    "gp_id": "GP00008",
+    "cas": "3411-95-8",
+    "n_experiments": 1,
+    "ls_values": [
+      23.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "2-(2-Hydroxyphenyl) Benzothiazole (Hbt)",
+    "smiles": "C1=CC=C(C(=C1)C2=NC3=CC=CC=C3S2)O",
+    "smiles_source": "cas:3411-95-8"
+  },
+  {
+    "gp_id": "GP00009",
+    "cas": "835-64-3",
+    "n_experiments": 1,
+    "ls_values": [
+      40.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "2-(2-Hydroxyphenyl)-Benzoxazole",
+    "smiles": "C1=CC=C(C(=C1)C2=NC3=CC=CC=C3O2)O",
+    "smiles_source": "cas:835-64-3"
+  },
+  {
+    "gp_id": "GP00015",
+    "cas": "125520-62-9",
+    "n_experiments": 1,
+    "ls_values": [
+      30.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "4-Phenyl-3-Furoxancarbonitrile",
+    "smiles": "C1=CC=C(C=C1)C2=NO[N+](=C2C#N)[O-]",
+    "smiles_source": "cas:125520-62-9"
+  },
+  {
+    "gp_id": "GP00038",
+    "cas": "23411-34-9",
+    "n_experiments": 1,
+    "ls_values": [
+      23.39,
+      12.49
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "CaEDTA",
+    "smiles": "C(CN(CC(=O)[O-])CC(=O)[O-])N(CC(=O)[O-])CC(=O)[O-].O.O.[Na+].[Na+].[Ca+2]",
+    "smiles_source": "cas:23411-34-9"
+  },
+  {
+    "gp_id": "GP00041",
+    "cas": "4697-36-3",
+    "n_experiments": 1,
+    "ls_values": [
+      23.67
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Carbenicillin",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C3=CC=CC=C3)C(=O)O)C(=O)O)C",
+    "smiles_source": "cas:4697-36-3"
+  },
+  {
+    "gp_id": "GP00042",
+    "cas": "555-60-2",
+    "n_experiments": 1,
+    "ls_values": [
+      60.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Carbonyl Cyanide M-Chlorophenyl Hydrazone",
+    "smiles": "C1=CC(=CC(=C1)Cl)NN=C(C#N)C#N",
+    "smiles_source": "cas:555-60-2"
+  },
+  {
+    "gp_id": "GP00043",
+    "cas": "370-86-5",
+    "n_experiments": 1,
+    "ls_values": [
+      38.46
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Carbonylcyanide-P-Trifluoromethoxyphenylhydrazone",
+    "smiles": "C1=CC(=CC=C1NN=C(C#N)C#N)OC(F)(F)F",
+    "smiles_source": "cas:370-86-5"
+  },
+  {
+    "gp_id": "GP00050",
+    "cas": "14639-25-9",
+    "n_experiments": 1,
+    "ls_values": [
+      36.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Chromium Picolinate",
+    "smiles": "C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].C1=CC=NC(=C1)C(=O)[O-].[Cr+3]",
+    "smiles_source": "cas:14639-25-9"
+  },
+  {
+    "gp_id": "GP00060",
+    "cas": "60-23-1",
+    "n_experiments": 1,
+    "ls_values": [
+      45.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Cysteamine",
+    "smiles": "C(CS)N",
+    "smiles_source": "cas:60-23-1"
+  },
+  {
+    "gp_id": "GP00063",
+    "cas": "10284-63-6",
+    "n_experiments": 1,
+    "ls_values": [
+      13.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "D-Pinitol",
+    "smiles": "COC1[C@@H]([C@H](C([C@@H]([C@@H]1O)O)O)O)O",
+    "smiles_source": "cas:10284-63-6"
+  },
+  {
+    "gp_id": "GP00067",
+    "cas": "127-33-3",
+    "n_experiments": 1,
+    "ls_values": [
+      16.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Demeclocycline",
+    "smiles": "CN(C)[C@H]1[C@@H]2C[C@@H]3[C@@H](C4=C(C=CC(=C4C(=C3C(=O)[C@@]2(C(=C(C1=O)C(=O)N)O)O)O)O)Cl)O",
+    "smiles_source": "cas:127-33-3"
+  },
+  {
+    "gp_id": "GP00068",
+    "cas": "14611-51-9",
+    "n_experiments": 1,
+    "ls_values": [
+      15.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Deprenyl",
+    "smiles": "C[C@H](CC1=CC=CC=C1)N(C)CC#C",
+    "smiles_source": "cas:14611-51-9"
+  },
+  {
+    "gp_id": "GP00069",
+    "cas": "21007-21-6",
+    "n_experiments": 2,
+    "ls_values": [
+      21.7,
+      21.7,
+      28.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "DHhP-6",
+    "smiles": "[H+].[H+].CC1=CC2=CC3=C(C(=C([N-]3)C=C4C(=C(C(=CC5=NC(=CC1=N2)C=C5C)[N-]4)C)CCC(=O)[O-])CCC(=O)[O-])C.[Cl-].[Fe+3]",
+    "smiles_source": "cas:21007-21-6"
+  },
+  {
+    "gp_id": "GP00070",
+    "cas": "22959-81-5",
+    "n_experiments": 1,
+    "ls_values": [],
+    "has_opposite": false,
+    "label": "Unknown",
+    "name": "Diazaborine",
+    "smiles": "B1(C2=CC=CC=C2C=NN1S(=O)(=O)C3=CC=C(C=C3)C)O",
+    "smiles_source": "cas:22959-81-5"
+  },
+  {
+    "gp_id": "GP00073",
+    "cas": "69655-05-6",
+    "n_experiments": 1,
+    "ls_values": [
+      5.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Didanosine",
+    "smiles": "C1C[C@@H](O[C@@H]1CO)N2C=NC3=C2N=CNC3=O",
+    "smiles_source": "cas:69655-05-6"
+  },
+  {
+    "gp_id": "GP00075",
+    "cas": "3613-73-8",
+    "n_experiments": 1,
+    "ls_values": [
+      2.5,
+      3.7
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Dimebolin",
+    "smiles": "CC1=CC2=C(C=C1)N(C3=C2CN(CC3)C)CCC4=CN=C(C=C4)C",
+    "smiles_source": "cas:3613-73-8"
+  },
+  {
+    "gp_id": "GP00079",
+    "cas": "564-25-0",
+    "n_experiments": 1,
+    "ls_values": [
+      18.0,
+      17.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Doxycycline",
+    "smiles": "C[C@@H]1[C@H]2[C@@H]([C@H]3[C@@H](C(=O)C(=C([C@]3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O",
+    "smiles_source": "cas:564-25-0"
+  },
+  {
+    "gp_id": "GP00083",
+    "cas": "989-51-5",
+    "n_experiments": 2,
+    "ls_values": [
+      10.1,
+      13.5
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Epigallocatechin Gallate",
+    "smiles": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+    "smiles_source": "cas:989-51-5"
+  },
+  {
+    "gp_id": "GP00084",
+    "cas": "63177-57-1",
+    "n_experiments": 1,
+    "ls_values": [
+      18.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Erbstatin Analogue",
+    "smiles": "COC(=O)/C=C/C1=C(C=CC(=C1)O)O",
+    "smiles_source": "cas:63177-57-1"
+  },
+  {
+    "gp_id": "GP00087",
+    "cas": "60-00-4",
+    "n_experiments": 1,
+    "ls_values": [
+      50.0,
+      25.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Ethylene-Diamine-Tetra-Acetic Acid",
+    "smiles": "C(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+    "smiles_source": "cas:60-00-4"
+  },
+  {
+    "gp_id": "GP00091",
+    "cas": "103745-39-7",
+    "n_experiments": 1,
+    "ls_values": [
+      14.5
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Fasudil",
+    "smiles": "C1CNCCN(C1)S(=O)(=O)C2=CC=CC3=C2C=CN=C3",
+    "smiles_source": "cas:103745-39-7"
+  },
+  {
+    "gp_id": "GP00095",
+    "cas": "99685-96-8",
+    "n_experiments": 1,
+    "ls_values": [
+      90.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Fullerene C60",
+    "smiles": "C12=C3C4=C5C6=C1C7=C8C9=C1C%10=C%11C(=C29)C3=C2C3=C4C4=C5C5=C9C6=C7C6=C7C8=C1C1=C8C%10=C%10C%11=C2C2=C3C3=C4C4=C5C5=C%11C%12=C(C6=C95)C7=C1C1=C%12C5=C%11C4=C3C3=C5C(=C81)C%10=C23",
+    "smiles_source": "cas:99685-96-8"
+  },
+  {
+    "gp_id": "GP00099",
+    "cas": "180977-44-0",
+    "n_experiments": 1,
+    "ls_values": [
+      22.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Ggti-298",
+    "smiles": "CC(C)C[C@@H](C(=O)OC)NC(=O)C1=C(C=C(C=C1)NC[C@H](CS)N)C2=CC=CC3=CC=CC=C32",
+    "smiles_source": "cas:180977-44-0"
+  },
+  {
+    "gp_id": "GP00106",
+    "cas": "98299-40-2",
+    "n_experiments": 1,
+    "ls_values": [
+      15.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Hexahydro-Sila-Difenidol Hydrochloride",
+    "smiles": "C1CCC(CC1)[Si](CCCN2CCCCC2)(C3=CC=CC=C3)O",
+    "smiles_source": "cas:98299-40-2"
+  },
+  {
+    "gp_id": "GP00111",
+    "cas": "59-01-8",
+    "n_experiments": 1,
+    "ls_values": [
+      24.69,
+      27.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Kanamycin",
+    "smiles": "C1[C@H]([C@@H]([C@H]([C@@H]([C@H]1N)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CN)O)O)O)O)O[C@@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)N)O)N",
+    "smiles_source": "cas:59-01-8"
+  },
+  {
+    "gp_id": "GP00115",
+    "cas": "139298-40-1",
+    "n_experiments": 1,
+    "ls_values": [
+      20.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Kn-93",
+    "smiles": "CN(CC=CC1=CC=C(C=C1)Cl)CC2=CC=CC=C2N(CCO)S(=O)(=O)C3=CC=C(C=C3)OC",
+    "smiles_source": "cas:139298-40-1"
+  },
+  {
+    "gp_id": "GP00117",
+    "cas": "1177806-11-9",
+    "n_experiments": 1,
+    "ls_values": [
+      22.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "L-744,832",
+    "smiles": "CC[C@@H](C)[C@@H](CO[C@@H](CC1=CC=CC=C1)C(=O)N[C@@H](CCS(=O)(=O)C)C(=O)OC(C)C)NC[C@H](CS)N",
+    "smiles_source": "cas:1177806-11-9"
+  },
+  {
+    "gp_id": "GP00120",
+    "cas": "7447-41-8",
+    "n_experiments": 2,
+    "ls_values": [
+      10.0,
+      0.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Lithium Chloride",
+    "smiles": "[Li+].[Cl-]",
+    "smiles_source": "cas:7447-41-8"
+  },
+  {
+    "gp_id": "GP00127",
+    "cas": "7439-95-4",
+    "n_experiments": 1,
+    "ls_values": [
+      34.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Magnesium",
+    "smiles": "[Mg]",
+    "smiles_source": "cas:7439-95-4"
+  },
+  {
+    "gp_id": "GP00133",
+    "cas": "15985-39-4",
+    "n_experiments": 1,
+    "ls_values": [],
+    "has_opposite": false,
+    "label": "Unknown",
+    "name": "Methionine Sulfoximine",
+    "smiles": "CS(=N)(=O)CC[C@@H](C(=O)O)N",
+    "smiles_source": "cas:15985-39-4"
+  },
+  {
+    "gp_id": "GP00134",
+    "cas": "20229-30-5",
+    "n_experiments": 1,
+    "ls_values": [
+      25.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Methiothepin",
+    "smiles": "CN1CCN(CC1)C2CC3=CC=CC=C3SC4=C2C=C(C=C4)SC",
+    "smiles_source": "cas:20229-30-5"
+  },
+  {
+    "gp_id": "GP00151",
+    "cas": "158836-71-6",
+    "n_experiments": 1,
+    "ls_values": [
+      12.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Nitroflurbiprofen",
+    "smiles": "CC(C1=CC(=C(C=C1)C2=CC=CC=C2)F)C(=O)OCCCCO[N+](=O)[O-]",
+    "smiles_source": "cas:158836-71-6"
+  },
+  {
+    "gp_id": "GP00155",
+    "cas": "111-58-0",
+    "n_experiments": 1,
+    "ls_values": [
+      15.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Oleoylethanolamide",
+    "smiles": "CCCCCCCC/C=C\\CCCCCCCC(=O)NCCO",
+    "smiles_source": "cas:111-58-0"
+  },
+  {
+    "gp_id": "GP00156",
+    "cas": "328-42-7",
+    "n_experiments": 1,
+    "ls_values": [
+      25.0,
+      13.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Oxaloacetic Acid",
+    "smiles": "C(C(=O)C(=O)O)C(=O)O",
+    "smiles_source": "cas:328-42-7"
+  },
+  {
+    "gp_id": "GP00159",
+    "cas": "1814-64-8",
+    "n_experiments": 1,
+    "ls_values": [
+      33.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Papp",
+    "smiles": "C1CN(CCN1CCC2=CC=C(C=C2)N)C3=CC=CC(=C3)C(F)(F)F",
+    "smiles_source": "cas:1814-64-8"
+  },
+  {
+    "gp_id": "GP00160",
+    "cas": "4685-14-7",
+    "n_experiments": 1,
+    "ls_values": [
+      57.61
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Paraquat",
+    "smiles": "C[N+]1=CC=C(C=C1)C2=CC=[N+](C=C2)C",
+    "smiles_source": "cas:4685-14-7"
+  },
+  {
+    "gp_id": "GP00164",
+    "cas": "4428-95-9",
+    "n_experiments": 1,
+    "ls_values": [
+      5.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Phosphonoformic Acid",
+    "smiles": "C(=O)(O)P(=O)(O)O",
+    "smiles_source": "cas:4428-95-9"
+  },
+  {
+    "gp_id": "GP00174",
+    "cas": "482-35-9",
+    "n_experiments": 1,
+    "ls_values": [
+      23.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Quercetin-3-O-Glucoside",
+    "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O)O",
+    "smiles_source": "cas:482-35-9"
+  },
+  {
+    "gp_id": "GP00180",
+    "cas": "Royalactin",
+    "n_experiments": 2,
+    "ls_values": [
+      33.9,
+      18.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Royalactin",
+    "smiles": null,
+    "smiles_source": null
+  },
+  {
+    "gp_id": "GP00181",
+    "cas": "91-53-2",
+    "n_experiments": 2,
+    "ls_values": [
+      20.0,
+      32.1
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Santokvin",
+    "smiles": "CCOC1=CC2=C(C=C1)NC(C=C2C)(C)C",
+    "smiles_source": "cas:91-53-2"
+  },
+  {
+    "gp_id": "GP00194",
+    "cas": "78416-81-6",
+    "n_experiments": 1,
+    "ls_values": [
+      27.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Trequinsin Hydrochloride",
+    "smiles": "CC1=CC(=C(C(=C1)C)N=C2C=C3C4=CC(=C(C=C4CCN3C(=O)N2C)OC)OC)C.Cl",
+    "smiles_source": "cas:78416-81-6"
+  },
+  {
+    "gp_id": "GP00202",
+    "cas": "133550-30-8",
+    "n_experiments": 1,
+    "ls_values": [
+      17.5
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Tyrphostin Ag 490",
+    "smiles": "C1=CC=C(C=C1)CNC(=O)/C(=C/C2=CC(=C(C=C2)O)O)/C#N",
+    "smiles_source": "cas:133550-30-8"
+  },
+  {
+    "gp_id": "GP00205",
+    "cas": "2430-27-5",
+    "n_experiments": 1,
+    "ls_values": [
+      21.0,
+      35.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Valpromide",
+    "smiles": "CCCC(CCC)C(=O)N",
+    "smiles_source": "cas:2430-27-5"
+  },
+  {
+    "gp_id": "GP00208",
+    "cas": "98-92-0",
+    "n_experiments": 1,
+    "ls_values": [
+      6.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Vitamin B3",
+    "smiles": "C1=CC(=CN=C1)C(=O)N",
+    "smiles_source": "cas:98-92-0"
+  },
+  {
+    "gp_id": "GP00209",
+    "cas": "79-83-4",
+    "n_experiments": 1,
+    "ls_values": [
+      18.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Vitamin B5",
+    "smiles": "CC(C)(CO)[C@H](C(=O)NCCC(=O)O)O",
+    "smiles_source": "cas:79-83-4"
+  },
+  {
+    "gp_id": "GP00212",
+    "cas": "328-50-7",
+    "n_experiments": 1,
+    "ls_values": [
+      50.0
+    ],
+    "has_opposite": false,
+    "label": "Anti-Aging",
+    "name": "Α-Ketoglutarate",
+    "smiles": "C(CC(=O)O)C(=O)C(=O)O",
+    "smiles_source": "cas:328-50-7"
+  }
+]
