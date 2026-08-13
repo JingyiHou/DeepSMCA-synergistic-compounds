@@ -263,7 +263,7 @@ ADMET modality is computable for every external compound. This is a reduced
 model, and the figures below describe its generalization rather than that of the
 full architecture.
 
-| Metric | D1+D2 (main, n=85) | D1 only (control, n=87) | Tri-modal (exploratory, n=16) |
+| Metric | D1+D2 (main, n=85) | D1 only (control, n=85) | Tri-modal (exploratory, n=16) |
 |---|---|---|---|
 | AUC | 0.626 | 0.591 | 0.050 |
 | Accuracy | 0.494 | 0.460 | 0.313 |
