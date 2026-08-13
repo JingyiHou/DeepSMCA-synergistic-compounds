@@ -167,12 +167,12 @@ the network. Rerun the collectors only to refresh the compound sources.
 `results/tables/` — `supplementary_compound_list.csv`, `class_distribution.csv`,
 `train_valid_split.csv`, `feature_dimensions.csv`.
 
-A total of 1,734 anti-aging bioactive compounds were retrieved from the DrugAge, 
-Aging Atlas, DrugBank databases, and relevant literature. The Prepare Ligands 
-function in Discovery Studio software was used to visualize these compounds and 
-eliminate duplicate structures, excluding those with molecular weights exceeding 
-1,500 Da. After filtering for compounds with complete three-dimensional feature 
-data (molecular descriptors, ADMET parameters, and PPI network targets), 914 
+A total of 1,734 compounds were retrieved from the DrugAge, Aging Atlas, 
+DrugBank databases, and relevant literature. The Prepare Ligands function in 
+Discovery Studio software was used to visualize these compounds and eliminate 
+duplicate structures, excluding those with molecular weights exceeding 1,500 Da. 
+After filtering for compounds with complete three-dimensional feature data 
+(molecular descriptors, ADMET parameters, and PPI network targets), 914 
 compounds were retained for model training and evaluation, comprising 698 Anti-Aging
 and 216 No-Anti-Aging compounds. 
 
