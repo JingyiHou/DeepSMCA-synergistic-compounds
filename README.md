@@ -177,7 +177,7 @@ compounds were retained for model training and evaluation, comprising 698 Anti-A
 and 216 No-Anti-Aging compounds. 
 
 The three modalities are: **D1**, 208 RDKit molecular descriptors computed from
-SMILES; **D2**, 84 pkCSM-predicted ADMET properties; **D3**, a 2639-node STRING
+SMILES; **D2**, 84 pkCSM-predicted ADME properties; **D3**, a 2639-node STRING
 protein–protein interaction network encoded to 32 dimensions per node by a graph
 variational autoencoder.
 
